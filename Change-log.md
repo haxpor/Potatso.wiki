@@ -17,5 +17,5 @@ If you want to build Potatso out of such commit, just follow the following steps
 ## 17 March 2017 ([21defde](https://github.com/haxpor/Potatso/commit/21defde5b8a7771614d645b5deb64a4c53381cf2))
 
 * Changed `TodayWidget` name to `Potatso`
-* Adjusted label and button element on widget UI to make it look better 
+* Adjusted position of label and button element on widget UI to make it look better 
 
